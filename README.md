@@ -11,19 +11,15 @@ Résultats obtenus :
 ## Résultats obtenus
 
 ### 1. Résultat de traitement d'une attestation
-
 ![Résultat attestation](résultat%20attestation%20cp.jpeg)
 
 ### 2. Résultat de génération du fichier CSV
-
 ![Résultat CSV](résultat%20csv%20cp.jpeg)
 
 ### 3. Résultat de traitement d'une facture
-
 ![Résultat facture](résultat%20facture%20cp.jpeg)
 
 ### 4. Résultat de génération du fichier JSON
-
-![Résultat JSON](résultat%20json%20capture%20jpeg)
+![Résultat JSON](résultat%20json%20capture.jpeg)
 Difficultés rencontrées et solutions apportées:
 Les scans inclinés et bruités dégradaient la lecture : nous avons ajouté un débruitage et un redressement automatique. Un numéro de CIN était confondu avec un numéro de téléphone, et le total des factures était mal détecté : nous avons corrigé les règles d’extraction et donné la priorité à la ligne « TTC ». Enfin, EasyOCR est lent sans carte graphique : nous avons donc gardé la possibilité d’utiliser Tesseract, plus rapide.
