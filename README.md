@@ -7,6 +7,6 @@ Nous avons développé un programme Python qui suit un pipeline en six étapes :
 Technologies et bibliothèques utilisées
 Le projet est écrit en Python. OpenCV et NumPy servent au traitement des images, PyMuPDF à la lecture des PDF, et Tesseract et EasyOCR à la reconnaissance du texte. Les modules standard re, json, csv et argparse servent à l’extraction, à l’export et aux options du programme.
 Résultats obtenus : 
-
+[Description de l'image](résultatattestationcp.jpeg.png)
 Difficultés rencontrées et solutions apportées:
 Les scans inclinés et bruités dégradaient la lecture : nous avons ajouté un débruitage et un redressement automatique. Un numéro de CIN était confondu avec un numéro de téléphone, et le total des factures était mal détecté : nous avons corrigé les règles d’extraction et donné la priorité à la ligne « TTC ». Enfin, EasyOCR est lent sans carte graphique : nous avons donc gardé la possibilité d’utiliser Tesseract, plus rapide.
